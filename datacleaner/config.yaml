@@ -1,0 +1,59 @@
+header_mappings:
+  id: record_id
+  record number: record_id
+  ref_num: record_id
+  date: date
+  details: description
+  description: description
+  location: address
+  address: address
+  contractor: contractor
+  owner: contractor
+  valuation: valuation
+  fees: fees
+
+keep_columns:
+  - record_id
+  - date
+  - description
+  - address
+  - contractor
+  - fees
+
+classification:
+  residential: [
+    "house",
+    "apartment",
+    "residential",
+    "condo",
+    "condominium",
+    "flat",
+    "townhouse",
+    "villa",
+    "duplex",
+    "bungalow",
+    "cottage",
+    "single-family",
+    "multi-family",
+    "home",
+    "housing"
+  ]
+  commercial: [
+    "office",
+    "retail",
+    "warehouse",
+    "commercial",
+    "shop",
+    "mall",
+    "plaza",
+    "store",
+    "supermarket",
+    "distribution center",
+    "logistics",
+    "industrial",
+    "factory",
+    "plant",
+    "workshop",
+    "mixed-use",
+    "business park"
+  ]
